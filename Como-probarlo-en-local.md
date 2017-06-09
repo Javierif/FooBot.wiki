@@ -5,7 +5,10 @@ En esta sección explicaré como arrancar el bot en local para que podamos ver e
 
 -Una vez descargado e instalado, lo ejecutamos y rellenamos la barra de direcciones con los siguientes datos:
 
-(Pendiente)
+<img src="https://preview.ibb.co/c8fmtF/config.png" alt="config" border="0">
 
 -Ahora solamente tenemos que darle al play a nuestro proyecto en visual studio y podremos hablarle al bot:
+
+<img src="https://preview.ibb.co/nmbgSa/listo.png" alt="listo" border="0">
+
 ![screenshot](https://github.com/Javierif/BotTiempo/blob/master/BotTiempo/BotTiempo/ScreenShots/2.png?raw=true)
