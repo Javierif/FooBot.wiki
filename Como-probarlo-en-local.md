@@ -11,4 +11,6 @@ En esta sección explicaré como arrancar el bot en local para que podamos ver e
 
 <img src="https://preview.ibb.co/nmbgSa/listo.png" alt="listo" border="0">
 
+
+***
 ![screenshot](https://github.com/Javierif/BotTiempo/blob/master/BotTiempo/BotTiempo/ScreenShots/2.png?raw=true)
