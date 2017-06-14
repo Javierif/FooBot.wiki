@@ -5,6 +5,6 @@
               1. Hola maiki
               2. ¿Estas ya por aquí? ¿es ya veves?
               3. Buenas
--Añadir Módulo para guardar mensajes.
--Añadir Módulo para crear Categorías.
--Añadir Módulo para que devuelva los mensajes guardados por categorías.
+-Añadir Módulo para guardar mensajes.<br>
+-Añadir Módulo para crear Categorías.<br>
+-Añadir Módulo para que devuelva los mensajes guardados por categorías.<br>
