@@ -8,4 +8,5 @@
 -Añadir Módulo para guardar mensajes.<br>
 -Añadir Módulo para crear Categorías.<br>
 -Añadir Módulo para que devuelva los mensajes guardados por categorías.<br>
--Añadir un menú con botones al estilo @BotFather (Si se puede en grupos... investigar)
+-Añadir un menú con botones al estilo @BotFather (Si se puede en grupos... investigar)<br>
+-Enviar imagenes en vez de links
